@@ -21,8 +21,8 @@ kotlin {
     }
 
     jsMain.dependencies {
-      implementation(npm("highlight.js", libs.versions.npm.highlightjs.get()))
-      implementation(npm("@xterm/xterm", libs.versions.npm.xtermjs.get()))
+      npm("highlight.js", libs.versions.npm.highlightjs.get())
+      npm("@xterm/xterm", libs.versions.npm.xtermjs.get())
     }
   }
 }
