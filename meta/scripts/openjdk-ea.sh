@@ -3,7 +3,7 @@
 # set -u won't work for sdkman
 set -e
 
-jdk_version=${1:-28}
+jdk_version=${1:-29}
 
 # Find OS type
 case "$OSTYPE" in

@@ -246,7 +246,6 @@ public final class BuildConfig {
 	public static final field repoMvnCentral Ljava/lang/String;
 	public static final field repoMvnKotlindev Ljava/lang/String;
 	public static final field repoMvnSnapshot Ljava/lang/String;
-	public static final field repoNodejs Ljava/lang/String;
 	public static final field reproducibleBuilds Ljava/lang/String;
 	public static final field rwmutex Ljava/lang/String;
 	public static final field schemaKenerator Ljava/lang/String;
